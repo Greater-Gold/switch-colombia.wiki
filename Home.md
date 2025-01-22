@@ -5,5 +5,6 @@ Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium dolor
 Check out the other pages in the wiki to learn more!
 
 * [Setting-up](https://github.com/Greater-Gold/switch-colombia/wiki/Setting-up)
-* [Modifying the model](https://github.com/Greater-Gold/switch-colombia/wiki/Modifying-the-model)
 * [Plotting the Model](https://github.com/Greater-Gold/switch-colombia/wiki/Plotting-the-Model)
+* [Modifying the Model](https://github.com/Greater-Gold/switch-colombia/wiki/Modifying-the-Model)
+* [Creating a new Model](https://github.com/Greater-Gold/switch-colombia/wiki/Creating-a-new-Model)

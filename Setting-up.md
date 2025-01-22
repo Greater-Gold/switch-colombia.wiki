@@ -6,4 +6,4 @@ Switch is an open-source power system planning model that is uniquely suited for
 
 ## Install Switch-Colombia Model
 Download the files from the [Github Repository](https://github.com/Greater-Gold/switch-colombia). Then go into the root folder and run this command.
-`pip install .`
+```pip install .```

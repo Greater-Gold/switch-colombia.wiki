@@ -5,6 +5,5 @@ Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium dolor
 Check out the other pages in the wiki to learn more!
 
 * [Setting-up](https://github.com/Greater-Gold/switch-colombia/wiki/Setting-up)
-* [Creating and adding a model](https://github.com/Provim-Gaming/nylon/wiki/Creating-and-adding-a-model)
-* [Using the model](https://github.com/Provim-Gaming/nylon/wiki/Using-the-model)
-* [Plotting the Model](https://github.com/Provim-Gaming/nylon/wiki/Using-locators)
+* [Modifying the model](https://github.com/Greater-Gold/switch-colombia/wiki/Modifying-the-model)
+* [Plotting the Model](https://github.com/Greater-Gold/switch-colombia/wiki/Plotting-the-Model)

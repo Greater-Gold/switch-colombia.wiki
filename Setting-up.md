@@ -10,4 +10,4 @@ Download all files from the [Github Repository](https://github.com/Greater-Gold/
 ```
 pip install .
 ```
-This command will install the `swcol` package on the selected Python Environment, which contains some required libraries to transform and plot the results in the Python Notebooks. Once everything is installed correctly, try to [run one of the plot notebooks](https://github.com/Greater-Gold/switch-colombia/wiki/Using-the-plots) on ./notebooks/plot/
+This command will install the `swcol` package on the selected Python Environment, which contains some required libraries to transform and plot the results in the Python Notebooks. Once everything is installed correctly, [try to run one of the plot notebooks](https://github.com/Greater-Gold/switch-colombia/wiki/Using-the-plots) on `./notebooks/plot/`

@@ -1,5 +1,3 @@
-# Modifying the Model: Inputs Overview
-
 Modifying the model involves changing the inputs that Switch uses to run the model. These inputs are categorized into two types: **non-generated inputs** and **generated inputs**. This guide provides descriptions and explanations to help you understand and adjust them effectively. However, it is recommended referring to the official [Switch Documentation](https://ars.els-cdn.com/content/image/1-s2.0-S2352711018301547-mmc1.pdf) for more detailed information.
 
 ---

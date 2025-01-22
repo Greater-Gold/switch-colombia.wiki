@@ -1,4 +1,5 @@
 1. Creating a model
+
 To create a model Nylon can use, you will first need to install [Blockbench](https://www.blockbench.net/) and the [Animated Java Blockbench Plugin](https://github.com/Animated-Java/animated-java#how-to-install).
 Once finished, create a new Animated Java Rig, fill in the required options and set the exporter to JSON Exporter.
 From there you can create the model. If you aren't familiar with Animated Java yet, you can find their documentation [here](https://animated-java.dev/docs/home).

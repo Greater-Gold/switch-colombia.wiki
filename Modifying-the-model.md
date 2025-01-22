@@ -3,7 +3,7 @@ Modifying the model refers to change the inputs that Switch takes in order to ru
 ## 1. Non-Generated Inputs
 These inputs refers to everything that can't be generated using a script because it depends on external information such as new projects, new technologies or any input that is directly attached to the real world. In order to add or modify them, you must manually `edit` the file.
 
-Find the non-generated inputs in the following `.csv` files:
+Find the `non-generated inputs` in the following `.csv` files:
 * `financials`: 
 * `fuels`: 
 * `load_zones`: 
@@ -15,4 +15,6 @@ Find the non-generated inputs in the following `.csv` files:
 
 ## 2. Generated Inputs
 > Note: Make sure to have your `non-generated inputs` ready before running `/notebooks/generate/main.ipynb` since this script relies heavily on them, which could make Switch not solve the model properly.
-It is one of the most important aspects of this work, you will be able to generate all the necessary files related to the timeseries without much effort.
+Switch tiene una serie de variables que necesitan ser definidas en el tiempo, es por eso que en `switch-colombia` se incluye un generador único desde el cual pueden crearse todos los archivos necesarios relacionados a las series temporales sin mayor esfuerzo y es uno de los aspectos más importantes de este trabajo.
+
+Find the `generated inputs` in the following `.csv` files:

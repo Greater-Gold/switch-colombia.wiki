@@ -12,7 +12,8 @@ This command will install the `swcol` package on the selected Python Environment
 
 Switch is an open-source power system planning model that is uniquely suited for designing and studying future power systems that may have large shares of renewable energy, storage and/or demand response. It optimizes investment decisions for renewable and conventional generation, battery or hydrogen storage, hydro and other assets, based on how they would be used during a collection of sample days in many future years. This allows it to identify the least-cost system design to meet policy goals such as carbon or renewable energy targets while maintaining a reliable supply of power. It is an ideal choice for "what if" analyses of the cost of decarbonization or the appropriate role of new technologies.
 
-Once you have everything installed, try running the following command in the `./model` folder. It should take up to 5-10 minutes.
+Once you have everything installed, try running the model in the `./model` folder (Remember to activate your Python Environment if you are using a Manager).
 ```
 switch solve
 ```
+It should take up to 5-10 minutes depending on your machine.

@@ -1,4 +1,4 @@
-# 1. Creating a model
+##  1. Creating a model
 
 To create a model Nylon can use, you will first need to install [Blockbench](https://www.blockbench.net/) and the [Animated Java Blockbench Plugin](https://github.com/Animated-Java/animated-java#how-to-install).
 Once finished, create a new Animated Java Rig, fill in the required options and set the exporter to JSON Exporter.
@@ -7,7 +7,7 @@ From there you can create the model. If you aren't familiar with Animated Java y
 Once you have finished the model, you can export it via the Animated Java menu with Export Project.
 This will produce a .json file and the files for the resourcepack.
 
-# 2. Adding the model to mod resources
+## 2. Adding the model to mod resources
 
 To make the model available ingame, it needs to be included in your mod's resources folder.
 Models in mod resources are referenced by identifier, in format namespace:path.

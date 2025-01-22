@@ -4,5 +4,7 @@ A continuación se detallan los notebooks existentes, recuerde que es necesario 
 
 * `dispatch.ipynb` **Comparativa general por tecnología de la generación reportada desde XM con el output del despacho de Switch.** En este notebook se presentan los resultados de la serie temporal generada de Switch Colombia de manera general, a manera de agrupación de las tecnologías de generación (Eolica, Solar, Water, Térmica y Menores). También se presenta un año base con su respectivo error general.
 ![image](https://github.com/user-attachments/assets/429f9a51-4aff-468a-9aa8-ca94a7f53999)
-* `dispatch_by_plant.ipynb` Comparativa específica por planta y tecnología de la generación reportada desde XM con el output del despacho de Switch.
-* `scenario_sample.ipynb` Ejemplo de escenario real planteado por XM y aplicado a Switch, con los resultados obtenidos por XM.
+* `dispatch_by_plant.ipynb` **Comparativa específica por planta y tecnología de la generación reportada desde XM con el output del despacho de Switch.** Se presentan los resultados de la serie temporal generada de Switch Colombia de manera específica por planta, haciendo especial enfásis en la diferencia entre la generación obtenida y la esperada. El objetivo de este notebook es facilitar encontrar datos atípicos en alguna planta de nuestro modelo.
+![image](https://github.com/user-attachments/assets/d1beac9d-c429-4456-826f-bd39d79f4bbe)
+
+* `scenario_n.ipynb` **Ejemplo de escenario real planteado por XM y aplicado a Switch, con los resultados obtenidos por XM.** En el marco de la planeación energética en Colombia, la UPME es la entidad que actualmente emite una planificación oficial. Para dar validez al modelo suministrado por Switch, se han creado ciertos escenarios basados en el [Plan indicativo de expansión](https://www1.upme.gov.co/siel/Plan_expansin_generacion_transmision/Plan_indicativo_expansion_de_la_generacion_actu_2023_2037.pdf) emitidos por la UPME.

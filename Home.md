@@ -1,10 +1,19 @@
-# Welcome to the Switch‐Colombia wiki!
+# Welcome to the Switch-Colombia wiki!
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur?
+**Switch-Colombia** is an open-source power-system planning model tailored to Colombia. It adapts the Switch 2.0 framework to the country's grid topology, demand, generation fleet, and renewable resource profiles, so you can explore capacity-expansion and dispatch under multiple scenarios using transparent, reproducible inputs.
 
-Check out the other pages in the wiki to learn more!
+## What you can do here
 
-* [Setting-up](https://github.com/Greater-Gold/switch-colombia/wiki/Setting-up)
-* [Plotting the Model](https://github.com/Greater-Gold/switch-colombia/wiki/Plotting-the-Model)
-* [Modifying the Model](https://github.com/Greater-Gold/switch-colombia/wiki/Modifying-the-Model)
-* [Creating a new Model](https://github.com/Greater-Gold/switch-colombia/wiki/Creating-a-new-Model)
+- **Reproduce 2023 dispatch** and validate model behavior against observed data.  
+- **Explore UPME-aligned scenarios (to 2035)** to compare technology mixes, emissions, and capacity additions.  
+- **Prototype new policies or portfolios** (e.g., hydro expansion, wind/solar build-outs, transmission limits) and visualize outcomes with built-in notebooks.
+
+## Quick start
+
+1) **Install & run notebooks**  
+Follow **Setting up** to install Python ≥3.9, Jupyter/VS Code, and the `swcol` helper package; then launch the plotting notebooks. → [Setting up](./Setting-up)
+
+2) **Run the model**  
+After installing, try a baseline solve from `./model`:
+```bash
+switch solve
